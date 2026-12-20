@@ -1,0 +1,202 @@
+{
+ "label_outliers_dropped": 536,
+ "A: train Jan-Jun -> test Jul-Aug": {
+  "baseline (median $/mi by equip x distance band)": {
+   "all_rows": {
+    "MAE": 139.38661871143898,
+    "RMSE": 631.374400977414,
+    "MAPE%": 6.223605317746752,
+    "MedAPE%": 3.448231972375457
+   },
+   "excl_outlier_rows": {
+    "MAE": 96.27318415081707,
+    "RMSE": 235.3031811815434,
+    "MAPE%": 4.327776956314409,
+    "MedAPE%": 3.4086607372560604
+   }
+  },
+  "ridge (all features)": {
+   "all_rows": {
+    "MAE": 118.1674436342554,
+    "RMSE": 627.9477673407289,
+    "MAPE%": 5.187554315585906,
+    "MedAPE%": 2.7759359783922855
+   },
+   "excl_outlier_rows": {
+    "MAE": 74.9325015895305,
+    "RMSE": 224.23090869344574,
+    "MAPE%": 3.3274718352866355,
+    "MedAPE%": 2.758867340298017
+   }
+  },
+  "gbm, all features, no market structure": {
+   "all_rows": {
+    "MAE": 141.41802359576815,
+    "RMSE": 631.8807969366784,
+    "MAPE%": 6.90117411970779,
+    "MedAPE%": 2.4343441247912
+   },
+   "excl_outlier_rows": {
+    "MAE": 98.48755000096243,
+    "RMSE": 244.04780628350423,
+    "MAPE%": 5.083056810289708,
+    "MedAPE%": 2.3728752233466035
+   }
+  },
+  "two-stage (final)": {
+   "all_rows": {
+    "MAE": 131.0088181329539,
+    "RMSE": 627.8442455829273,
+    "MAPE%": 5.981352574254546,
+    "MedAPE%": 2.207745452348702
+   },
+   "excl_outlier_rows": {
+    "MAE": 88.01703557650961,
+    "RMSE": 238.91843699672123,
+    "MAPE%": 4.088926585191728,
+    "MedAPE%": 2.1729305787500666
+   }
+  }
+ },
+ "B: train Jan-Jul -> test Aug-Oct": {
+  "baseline (median $/mi by equip x distance band)": {
+   "all_rows": {
+    "MAE": 137.79612981187225,
+    "RMSE": 632.6414770792951,
+    "MAPE%": 6.374928061646269,
+    "MedAPE%": 3.3746818619093553
+   },
+   "excl_outlier_rows": {
+    "MAE": 93.89830744668137,
+    "RMSE": 254.46548170689638,
+    "MAPE%": 4.2827585768146585,
+    "MedAPE%": 3.322616484506454
+   }
+  },
+  "ridge (all features)": {
+   "all_rows": {
+    "MAE": 162.21474426066285,
+    "RMSE": 644.9626861947419,
+    "MAPE%": 7.120024036022922,
+    "MedAPE%": 4.723364698011125
+   },
+   "excl_outlier_rows": {
+    "MAE": 118.77067556736972,
+    "RMSE": 273.36701224281273,
+    "MAPE%": 5.14999457481623,
+    "MedAPE%": 4.677811999610522
+   }
+  },
+  "gbm, all features, no market structure": {
+   "all_rows": {
+    "MAE": 126.59920299856051,
+    "RMSE": 632.731564766706,
+    "MAPE%": 5.95092984487949,
+    "MedAPE%": 2.0590434468265766
+   },
+   "excl_outlier_rows": {
+    "MAE": 82.79198395694038,
+    "RMSE": 255.74496774947704,
+    "MAPE%": 3.9297838043875357,
+    "MedAPE%": 2.0260256627485296
+   }
+  },
+  "two-stage (final)": {
+   "all_rows": {
+    "MAE": 110.72886879351304,
+    "RMSE": 627.8964200014806,
+    "MAPE%": 5.128836109711201,
+    "MedAPE%": 1.3619798969093253
+   },
+   "excl_outlier_rows": {
+    "MAE": 66.78100712354983,
+    "RMSE": 249.02723416606983,
+    "MAPE%": 3.0565475080890643,
+    "MedAPE%": 1.3408045975710916
+   }
+  }
+ },
+ "C: train Jan-Aug -> test Sep-Oct": {
+  "baseline (median $/mi by equip x distance band)": {
+   "all_rows": {
+    "MAE": 140.26437956411914,
+    "RMSE": 639.3550086327471,
+    "MAPE%": 6.427769971240529,
+    "MedAPE%": 3.3902719346909382
+   },
+   "excl_outlier_rows": {
+    "MAE": 95.20737996524824,
+    "RMSE": 268.151870304103,
+    "MAPE%": 4.33597029114895,
+    "MedAPE%": 3.3460131141375595
+   }
+  },
+  "ridge (all features)": {
+   "all_rows": {
+    "MAE": 166.47291192026665,
+    "RMSE": 650.5001729383115,
+    "MAPE%": 7.214370890082355,
+    "MedAPE%": 4.788956807770147
+   },
+   "excl_outlier_rows": {
+    "MAE": 121.95613394622892,
+    "RMSE": 285.9449699927834,
+    "MAPE%": 5.237911349051115,
+    "MedAPE%": 4.747570769422146
+   }
+  },
+  "gbm, all features, no market structure": {
+   "all_rows": {
+    "MAE": 119.08087154578703,
+    "RMSE": 637.056714280715,
+    "MAPE%": 5.002100480514488,
+    "MedAPE%": 2.3823789111903086
+   },
+   "excl_outlier_rows": {
+    "MAE": 74.0950150118061,
+    "RMSE": 260.9223870688719,
+    "MAPE%": 2.953529400458717,
+    "MedAPE%": 2.365590751207035
+   }
+  },
+  "two-stage (final)": {
+   "all_rows": {
+    "MAE": 87.97135025653226,
+    "RMSE": 629.7199893489378,
+    "MAPE%": 3.811998007144468,
+    "MedAPE%": 1.0694082697121663
+   },
+   "excl_outlier_rows": {
+    "MAE": 42.64498049397085,
+    "RMSE": 249.37572916205562,
+    "MAPE%": 1.724213779933308,
+    "MedAPE%": 1.0532660928774502
+   }
+  }
+ },
+ "unseen_city_forward": {
+  "held_out_cities": [
+   "Bakersfield",
+   "Hartford",
+   "Memphis",
+   "New York",
+   "San Antonio",
+   "Toledo",
+   "Tulsa",
+   "Washington"
+  ],
+  "rows": 2516,
+  "gbm, all features, no market structure": {
+   "MAE": 125.90954035995605,
+   "RMSE": 666.7925108623281,
+   "MAPE%": 5.132279051039261,
+   "MedAPE%": 2.51724229228142
+  },
+  "two-stage (final)": {
+   "MAE": 94.87618820158966,
+   "RMSE": 660.995824883791,
+   "MAPE%": 3.940690827235545,
+   "MedAPE%": 1.1924229968301214
+  }
+ }
+}
